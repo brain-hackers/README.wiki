@@ -11,13 +11,13 @@ def main():
         if fn.name in {'Home.md', '_Sidebar.md', '_Footer.md'}:
             continue
 
-        fn_tokens = fn.name[:-3].split('_')
+        fn_tokens = fn.name[:-3].split(' > ')
         ptr = fn_tree
         for t in fn_tokens:
             ptr[t] = ptr.get(t, dict())
             ptr = ptr[t]
 
-        idfn[id(ptr)] = quote(fn.name[:-3].replace(' ', '-'))
+        idfn[id(ptr)] = quote(fn.name[:-3].replace('-', '\u2010').replace(' ', '-'))
 
         md = markdown.Markdown(extensions=['toc'])
 
