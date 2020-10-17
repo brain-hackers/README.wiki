@@ -1,5 +1,4 @@
 .PHONY:
-.PHONY:
 doctoc:
 	doctoc --title "### 目次" .
 
