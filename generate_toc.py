@@ -17,7 +17,7 @@ def main():
             ptr[t] = ptr.get(t, dict())
             ptr = ptr[t]
 
-        idfn[id(ptr)] = quote(fn.name[:-3].replace('-', '\u2010').replace(' ', '-'))
+        idfn[id(ptr)] = quote(fn.name[:-3].replace('-', '\u2010').replace(' ', '-').replace('>', '-'))
 
         md = markdown.Markdown(extensions=['toc'])
 
