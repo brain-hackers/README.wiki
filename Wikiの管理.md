@@ -33,7 +33,7 @@ $ git clone https://github.com/brain-hackers/README.wiki.git
 
 # ファイル名とサイドバーの関係
 
-サイドバーの目次は、Wikiに含まれるMarkdown文書のファイル名から `gen_sidebar.py` で自動生成している。 `make generate-sidebar` で呼ぶことが出来る。Wiki に文書を追加する度に実行してコミットする。
+サイドバーの目次は、Wikiに含まれるMarkdown文書のファイル名から `gen.py` で自動生成している。 `make generate` で呼ぶことが出来る。Wiki に文書を追加する度に実行してコミットする。
 
 ファイル名に ` > `（前後にスペース必須）が含まれていると、その左側はセクション名と解釈される。
 
