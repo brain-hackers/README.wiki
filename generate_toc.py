@@ -17,7 +17,7 @@ def main():
             ptr[t] = ptr.get(t, dict())
             ptr = ptr[t]
 
-        idfn[id(ptr)] = quote(fn.name)
+        idfn[id(ptr)] = quote(fn.name[:-3].replace(' ', '-'))
 
         md = markdown.Markdown(extensions=['toc'])
 
@@ -40,7 +40,7 @@ def recurse(f, d, idfn, level=1):
     for k, child_dict in d.items():
         if not child_dict:
             continue
-        f.write(f'#'*level + f' {k}\n')
+        f.write('#' + '##' * (level-1) + f' {k}\n')
         recurse(f, child_dict, idfn, level=level+1)
 
 
