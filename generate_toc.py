@@ -1,4 +1,5 @@
 from pathlib import Path
+from unicodedata import normalize
 from urllib.parse import quote
 import markdown
 
@@ -17,7 +18,8 @@ def main():
             ptr[t] = ptr.get(t, dict())
             ptr = ptr[t]
 
-        idfn[id(ptr)] = quote(fn.name[:-3].replace('-', '\u2010').replace(' ', '-').replace('>', '-'))
+        normalized = normalize('NFC', fn.name[:-3])
+        idfn[id(ptr)] = quote(normalized.replace(' ', '-').replace('>', '-'), encoding='utf-8')
 
         md = markdown.Markdown(extensions=['toc'])
 
