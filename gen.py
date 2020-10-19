@@ -12,14 +12,14 @@ def main():
         if fn.name in {'Home.md', '_Sidebar.md', '_Footer.md'}:
             continue
 
-        fn_tokens = fn.name[:-3].split(' > ')
+        fn_tokens = fn.name[:-3].split(' ＞ ')
         ptr = fn_tree
         for t in fn_tokens:
             ptr[t] = ptr.get(t, dict())
             ptr = ptr[t]
 
         normalized = normalize('NFC', fn.name[:-3])
-        idfn[id(ptr)] = quote(normalized.replace(' ', '-').replace('>', '-'), encoding='utf-8')
+        idfn[id(ptr)] = quote(normalized.replace(' ', '-'), encoding='utf-8')
 
         md = markdown.Markdown(extensions=['toc'])
 
