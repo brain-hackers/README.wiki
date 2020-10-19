@@ -12,7 +12,7 @@ def main():
         if fn.name in {'Home.md', '_Sidebar.md', '_Footer.md'}:
             continue
 
-        fn_tokens = fn.name[:-3].split('＞')
+        fn_tokens = fn.name[:-3].replace('-', ' ').split('＞')
         ptr = fn_tree
         for t in fn_tokens:
             ptr[t] = ptr.get(t, dict())
