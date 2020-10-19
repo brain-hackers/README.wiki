@@ -2,7 +2,7 @@
 
 [Home](Home)
 
- - [Wikiの管理](Wiki%E3%81%AE%E7%AE%A1%E7%90%86)
+ - [Wikiの編集方法](Wiki%E3%81%AE%E7%B7%A8%E9%9B%86%E6%96%B9%E6%B3%95)
 # Linux
  - [ビルド](Linux-%EF%BC%9E-%E3%83%93%E3%83%AB%E3%83%89)
 # U‐Boot
