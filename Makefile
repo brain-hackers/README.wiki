@@ -1,4 +1,7 @@
 .PHONY:
+finalize: doctoc generate
+
+.PHONY:
 doctoc:
 	doctoc --title "### 目次" .
 
