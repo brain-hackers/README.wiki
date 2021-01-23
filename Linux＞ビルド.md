@@ -1,17 +1,37 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+### 目次
+
+- [依存関係のインストール](#%E4%BE%9D%E5%AD%98%E9%96%A2%E4%BF%82%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+- [gitリポジトリのクローン](#git%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3)
+- [Linuxのビルド](#linux%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89)
+- [Debianのビルド](#debian%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # 依存関係のインストール
 `sudo apt install build-essential bison flex libncurses5-dev gcc-arm-linux-gnueabi`
 で依存関係をインストールしてください。
 # gitリポジトリのクローン
-gitリポジトリをクローン(環境を作る)します。
-`git clone --recursive git@github.com:puhitaku/buildbrain.git`
+gitリポジトリをクローン(PCに必要なファイルをダウンロード)します。
+`git clone --recursive https://github.com/brain-hackers/buildbrain.git` 
 を実行します。かなり時間がかかるので寝る前などにやっておきましょう。
 # Linuxのビルド
-いよいよLinuxのビルドです。まず、`cd buildbrain`でディレクトリを変えてください。  
-1.`make ldefconfig`を実行して、`.config`ファイルを作成します。  
-2.`make lbuild`を実行してLinuxをビルドします。
-# Debian (buster) のビルド
-今行ったのはLinuxのカーネルのビルドです。Debianをビルドして、ソフトが動くようにしましょう。  
-1.欲しいパッケージを`./tools/setup_debian.sh`の51行目あたりに追記します。(任意)
+いよいよLinuxのビルドです。
+1.`cd buildbrain`でディレクトリを変えてください。  
+2.`make ldefconfig`を実行して、`.config`ファイルを作成します。  
+3.`make lbuild`を実行してLinuxをビルドします。
+# Debianのビルド
+Linuxのカーネルの準備ができたら、カーネルの上で動くアプリケーションを用意して、Linuxディストーションを完成させましょう。  
+1.バックグラウンドで`make aptcache`を実行します。  
+新しいウィンドウでターミナルを開き、`make aptcache`を実行してそのままにしておきます。
+2.`make debian`を実行します。これも長い時間がかかりますから時間のあるときに行いましょう。
+
+
+
+
+## パッケージの追加方法 (任意)
+欲しいパッケージを`./tools/setup_debian.sh`の51行目あたりに追記します。
 ```diff
     42	    apt install -y dialog sudo \
     43	                   libjpeg-dev libfreetype6 libfreetype6-dev zlib1g-dev \
@@ -25,8 +45,5 @@ gitリポジトリをクローン(環境を作る)します。
     51	                   resolvconf net-tools ssh openssh-client avahi-daemon
 +   52      apt install -y fbterm uim-fep uim-mozc
 ```
-2.バックグラウンドで`make aptcache`を実行します。  
-バックグラウンドでDebianのビルドの間ずっと実行するので、新しいターミナルウィンドウを開きましょう。  
-3.`make debian`を実行します。これも長い時間がかかりますから時間のあるときに行いましょう。
 
 [SDカードにコピー](https://github.com/brain-hackers/README/wiki/Linux＞SDカードにコピー)(現在執筆中)に続く…
