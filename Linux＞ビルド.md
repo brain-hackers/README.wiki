@@ -30,8 +30,8 @@ Linuxのカーネルの準備ができたら、カーネルの上で動くアプ
 
 
 
-##パッケージの追加方法
-欲しいパッケージを`./tools/setup_debian.sh`の51行目あたりに追記します。(任意)
+##パッケージの追加方法 (任意)
+欲しいパッケージを`./tools/setup_debian.sh`の51行目あたりに追記します。
 ```diff
     42	    apt install -y dialog sudo \
     43	                   libjpeg-dev libfreetype6 libfreetype6-dev zlib1g-dev \
