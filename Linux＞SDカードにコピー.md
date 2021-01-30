@@ -29,18 +29,18 @@
 LinuxをインストールするSDカードをPCに挿入してGPartedを起動します。  
 
 ###GPartedの起動  
-![GParted起動画面](https://github.com/brain-hackers/README/wiki/images/Launch-GParted.png)
+![GParted起動画面](https://github.com/brain-hackers/README/wiki/images/Launch-GParted.png)  
 GPartedの右上のメニューからSDカードを選びます。容量で選ぶとわかりやすいです。
 
 ###パーティションの削除  
-![パーティションの削除](https://github.com/brain-hackers/README/wiki/images/partition-delete.png)
+![パーティションの削除](https://github.com/brain-hackers/README/wiki/images/partition-delete.png)  
 ***この手順を実行すると、SDカードの内容が消去されます。必ずバックアップをしてから実行しましょう。***
 パーティションを右クリックして、メニューを表示させ、"削除"をクリックしてパーティションを削除します。
 
 ### パーティションの作成  
 まず、FAT32のパーティションを作成します。  
 先程と同じように"未割り当て"のパーティションを右クリックして"新規"をクリックします。  
-![新規パーティションの作成のダイアログ](https://github.com/brain-hackers/README/wiki/images/create-partition-fat32.png)
+![新規パーティションの作成のダイアログ](https://github.com/brain-hackers/README/wiki/images/create-partition-fat32.png)  
 上図のようなダイアログが表示されますから
 
 - 新しいサイズ：100MiBくらい
