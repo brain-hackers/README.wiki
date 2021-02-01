@@ -34,7 +34,7 @@ Gitリポジトリをクローンして、必要なファイルをダウンロ�
 # U-Bootのビルドとnk.binの作成
 1. `cd buildbrain`で`buildbrain`ディレクトリに入ります。
 
-2. `make udefconfig-sh*`を実行して、`.config`ファイルを作成します。
+2. `make udefconfig-sh*`を実行して、`.config`ファイルを作成します。\
 例）PW-Sx1のとき：`make udefconfig-sh1`
     PW-Sx5のとき：`make udefconfig-sh5`
 
