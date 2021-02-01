@@ -11,54 +11,56 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# 動作環境
 
+# 動作環境
 - Debian 10 (Buster)
 - Ubuntu 20.04 LTS
 
 本項では上記のいずれかを使用していることを前提で記述します。
 
-#前提
 
-この頁の内容を実行する前に[U‐Boot＞ビルド＞buildbrain](https://github.com/brain-hackers/README/wiki/U%E2%80%90Boot%EF%BC%9E%E3%83%93%E3%83%AB%E3%83%89%EF%BC%9Ebuildbrain)の内容を実行してください。  
+#前提
+この頁の内容を実行する前に[U‐Boot＞ビルド＞buildbrain](https://github.com/brain-hackers/README/wiki/U%E2%80%90Boot%EF%BC%9E%E3%83%93%E3%83%AB%E3%83%89%EF%BC%9Ebuildbrain)の内容を実行してください。
+
 
 # 依存関係のインストール
-`sudo apt install build-essential bison flex libncurses5-dev gcc-arm-linux-gnueabi debootstrap qemu-user-static`
+以下のコマンドで依存関係をインストールします。
 
-で依存関係をインストールしてください。
+```sh
+sudo apt install build-essential bison flex libncurses5-dev gcc-arm-linux-gnueabi debootstrap qemu-user-static
+```
 
 
 # Gitリポジトリのクローン
-Gitリポジトリをクローンして、必要なファイルをダウンロードします。
-`git clone --recursive https://github.com/brain-hackers/buildbrain.git` 
-を実行します。かなり時間がかかるので寝る前などにやっておきましょう。
+以下のコマンドでGitリポジトリをクローンして、必要なファイルをダウンロードします。長い時間がかかるので、時間のあるときに行いましょう。
+
+```
+git clone --recursive https://github.com/brain-hackers/buildbrain.git
+```
 
 
 # Linuxのビルド
+1. `cd buildbrain` で `buildbrain` ディレクトリに入ります。
 
-いよいよLinuxのビルドです。
+2. `make ldefconfig` を実行して、 `.config` ファイルを作成します。
 
-1.`cd buildbrain`で`buildbrain`ディレクトリに入ります。  
-
-2.`make ldefconfig`を実行して、`.config`ファイルを作成します。  
-
-3.`make lbuild`を実行してLinuxをビルドします。
+3. `make lbuild` を実行してLinuxをビルドします。
 
 
 # Debianのビルド
+Linuxのカーネルの準備ができたら、カーネルの上で動くアプリケーションを用意して、Linuxディストリビューションを完成させます。
 
-Linuxのカーネルの準備ができたら、カーネルの上で動くアプリケーションを用意して、Linuxディストリビューションを完成させましょう。  
+1. バックグラウンドで `make aptcache` を実行します。
 
-1.バックグラウンドで`make aptcache`を実行します。  
-新しいウィンドウでターミナルを開き、`make aptcache`を実行してそのままにしておきます。
+   - 新しいウィンドウでターミナルを開き、 `make aptcache` を実行してそのままにしておきます。
 
-2.`make debian`を実行します。これも長い時間がかかりますから時間のあるときに行いましょう。
+2. `make debian` を実行します。長い時間がかかるので、時間のあるときに行いましょう。
 
 
 ## パッケージの追加方法 (任意)
-欲しいパッケージを`./tools/setup_debian.sh`の51行目あたりに追記します。
+追加で欲しいパッケージを `./tools/setup_debian.sh` の51行目あたりに追記します。
 
-実際に追記した例を下に示します。
+実際に追記した例を以下に示します。
 
 ```diff
     42	    apt install -y dialog sudo \

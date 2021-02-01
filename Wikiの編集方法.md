@@ -30,14 +30,14 @@
 
 # 準備
 
-依存ライブラリをインストールする。
+依存ライブラリをインストールします。
 
 ```sh
 $ npm install -g doctoc
 $ pip3 install markdown
 ```
 
-WikiをCloneする。
+WikiをCloneします。
 
 ```sh
 $ git clone https://github.com/brain-hackers/README.wiki.git
@@ -51,13 +51,13 @@ $ git clone https://github.com/brain-hackers/README.wiki.git
 ## ページを追加・削除する
  - [ファイル名とサイドバーの関係](#ファイル名とサイドバーの関係)のルールに従ったファイル名でmdファイルを追加
     - 例: `大見出し ＞ 小見出し ＞ 項目.md`
- - 記事内容を記述する
- - ひととおり追加と削除が終わったら pull, `make finalize`, commit, push
+ - 記事内容を記述します
+ - ひととおり追加と削除が終わったら pull, `make finalize`, commit, push します
 
 
 ## ページを編集する
- - 記事内容を記述する
- - ひととおり編集が終わったら pull, `make finalize`, commit, push
+ - 記事内容を記述します
+ - ひととおり編集が終わったら pull, `make finalize`, commit, push します
 
 
 # 各文章内の目次生成
