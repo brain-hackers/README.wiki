@@ -9,3 +9,7 @@ doctoc:
 generate:
 	python3 gen.py
 
+.PHONY:
+preview:
+	python3 -m grip . 0.0.0.0
+
