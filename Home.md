@@ -10,7 +10,8 @@
  - [ビルド](Linux%EF%BC%9E%E3%83%93%E3%83%AB%E3%83%89)
 # Tips
  - [USB Ethernet Gadget](Tips%EF%BC%9EUSB-Ethernet-Gadget)
- - [Xorgの動かし方](Tips%EF%BC%9EXorg%E3%81%AE%E5%8B%95%E3%81%8B%E3%81%97%E6%96%B9)
+ - [Xorg](Tips%EF%BC%9EXorg)
+ - [ブラウザ](Tips%EF%BC%9E%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6)
 # U‐Boot
  - [ビルド](U%E2%80%90Boot%EF%BC%9E%E3%83%93%E3%83%AB%E3%83%89)
  - [起動 (EBOOT)](U%E2%80%90Boot%EF%BC%9E%E8%B5%B7%E5%8B%95-%28EBOOT%29)
