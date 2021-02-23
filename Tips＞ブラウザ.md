@@ -2,10 +2,10 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 ### 目次
 
-- [テキストベースでないブラウザを使うのは困難です](#%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%83%99%E3%83%BC%E3%82%B9%E3%81%A7%E3%81%AA%E3%81%84%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%82%92%E4%BD%BF%E3%81%86%E3%81%AE%E3%81%AF%E5%9B%B0%E9%9B%A3%E3%81%A7%E3%81%99)
-- [Midori](#midori)
-- [テキストベースブラウザ](#%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%83%99%E3%83%BC%E3%82%B9%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6)
-- [その他](#%E3%81%9D%E3%81%AE%E4%BB%96)
+- [グラフィカルブラウザ](#%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6)
+  - [Midori](#midori)
+  - [Surf](#surf)
+- [テキストブラウザ](#%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
