@@ -9,12 +9,12 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# テキストベースでないブラウザを使うのは困難です
+# グラフィカルブラウザ
 
-PW-Sx7 までの Brain が搭載している SoC は初代 Raspberry Pi のクロック周波数の約半分の速度で動作し、メモリ容量も半分以下の 128MB しかありません。つまり、インターネットブラウジングは現実的ではありません。例えば、[極めて高速に表示されることで有名な著名人のサイト](http://abehiroshi.la.coocan.jp/)の表示に実測15秒ほどかかります。また、Twitter は表示不可能です。
+**グラフィカルブラウザを使うのは困難です！** PW-Sx7 までの Brain が搭載している SoC は初代 Raspberry Pi のクロック周波数の約半分の速度で動作し、メモリ容量も半分以下の 128MB しかありません。つまり、インターネットブラウジングは現実的ではありません。例えば、[極めて高速に表示されることで有名な著名人のサイト](http://abehiroshi.la.coocan.jp/)の表示に実測15秒ほどかかります。また、Twitter は表示不可能です。
 
 
-# Midori
+## Midori
 
 代表的な軽量なブラウザの選択肢に Midori があります。Brainux にはプリインストールされています。Xorg が起動している状態で、以下のコマンドを実行すると Midori が起動します。
 
@@ -22,12 +22,12 @@ PW-Sx7 までの Brain が搭載している SoC は初代 Raspberry Pi のク�
    $ DISPLAY=:0 midori
    ```
 
-# テキストベースブラウザ
+## Surf
+
+[`surf`](https://surf.suckless.org/) も動作することを確認していますが、Midori と速度はほとんど変わりません。
+
+
+# テキストブラウザ
 
 Lynx や w3m は非常にスムーズに動作します。現実的なスピードで Web サイトを閲覧するにはこれらをおすすめします。
-
-
-# その他
-
-Midori がほぼ唯一のかろうじて使用に耐えうるグラフィカルなブラウザで、それ以外では [`surf`](https://surf.suckless.org/) も動作することを確認していますが、速度はほとんど変わりません。
 
