@@ -14,6 +14,7 @@ Brainux の初期状態では、USB コントローラーはホストとして�
 
  - [RouteR RUH-OTGU4](https://amz.run/4Kue)
  - [AINEX USB-120R](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-5EHA)
+ - [CY 90度左右角度付きMicro USB 2.0 OTGホストアダプター](https://amz.run/4LXg)
 
 
 # 使えない USB OTG ケーブル一覧
