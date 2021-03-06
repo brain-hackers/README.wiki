@@ -12,6 +12,7 @@
  - [Swap](Tips%EF%BC%9ESwap)
  - [USB Ethernet Gadget](Tips%EF%BC%9EUSB-Ethernet-Gadget)
  - [Xorg](Tips%EF%BC%9EXorg)
+ - [タッチパネル補正](Tips%EF%BC%9E%E3%82%BF%E3%83%83%E3%83%81%E3%83%91%E3%83%8D%E3%83%AB%E8%A3%9C%E6%AD%A3)
  - [ブラウザ](Tips%EF%BC%9E%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6)
 # U‐Boot
  - [ビルド](U%E2%80%90Boot%EF%BC%9E%E3%83%93%E3%83%AB%E3%83%89)
