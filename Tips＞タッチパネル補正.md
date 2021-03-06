@@ -35,7 +35,7 @@ openbox-session &
 
 # タッチパネル補正ツールの起動
 ```
-xinput-calibrator
+xinput_calibrator
 ```
 
 画面上に補正画面が表示されます。
