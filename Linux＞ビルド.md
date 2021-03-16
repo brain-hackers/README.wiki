@@ -6,7 +6,7 @@
 - [依存関係のインストール](#%E4%BE%9D%E5%AD%98%E9%96%A2%E4%BF%82%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 - [Gitリポジトリのクローン](#git%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3)
 - [Linuxのビルド](#linux%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89)
-- [Debianのビルド](#debian%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89)
+- [Brainuxのビルド](#brainux%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89)
   - [パッケージの追加方法 (任意)](#%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E3%81%AE%E8%BF%BD%E5%8A%A0%E6%96%B9%E6%B3%95-%E4%BB%BB%E6%84%8F)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -47,14 +47,14 @@ git clone --recursive https://github.com/brain-hackers/buildbrain.git
 3. `make lbuild` を実行してLinuxをビルドします。
 
 
-# Debianのビルド
+# Brainuxのビルド
 Linuxのカーネルの準備ができたら、カーネルの上で動くアプリケーションを用意して、Linuxディストリビューションを完成させます。
 
 1. バックグラウンドで `make aptcache` を実行します。
 
    - 新しいウィンドウでターミナルを開き、 `make aptcache` を実行してそのままにしておきます。
 
-2. `make debian` を実行します。長い時間がかかるので、時間のあるときに行いましょう。
+2. `make brainux` を実行します。長い時間がかかるので、時間のあるときに行いましょう。
 
 
 ## パッケージの追加方法 (任意)
@@ -76,4 +76,4 @@ Linuxのカーネルの準備ができたら、カーネルの上で動くアプ
 +   52      apt install -y fbterm uim-fep uim-mozc
 ```
 
-[SDカードにコピー](https://github.com/brain-hackers/README/wiki/Linux＞SDカードにコピー)(現在執筆中)に続く…
+[SDカードにコピー](https://github.com/brain-hackers/README/wiki/Linux＞SDカードにコピー)に続く…
