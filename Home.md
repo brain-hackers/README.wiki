@@ -9,6 +9,7 @@
 # Linux
  - [SDカードにコピー](Linux%EF%BC%9ESD%E3%82%AB%E3%83%BC%E3%83%89%E3%81%AB%E3%82%B3%E3%83%94%E3%83%BC)
  - [ビルド](Linux%EF%BC%9E%E3%83%93%E3%83%AB%E3%83%89)
+ - [開発](Linux%EF%BC%9E%E9%96%8B%E7%99%BA)
 # Tips
  - [OTG ケーブル](Tips%EF%BC%9EOTG-%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB)
  - [Swap](Tips%EF%BC%9ESwap)
